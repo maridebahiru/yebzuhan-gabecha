@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #d3a200;
+  --color-brand-secondary: #f9dc5c;
+  --color-brand-tertiary: #c41034;
+  --color-brand-white: #ffffff;
+  --color-brand-black: #000000;
+  --color-brand-dark-red: #65081b;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-brand-dark-red);
+  color: var(--color-brand-white);
+}
